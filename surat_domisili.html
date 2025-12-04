@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Surat Domisili</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="navbar-left">
+        <img
+          src="https://timur.jakarta.go.id/frontend3/images24/jt.png"
+          alt="Logo Kelurahan Ciracas"
+          class="navbar-logo"
+        />
+        <h1 class="navbar-title">Kelurahan Ciracas</h1>
+      </div>
+
+      <ul class="nav-links">
+        <li><a href="#" class="nav-link">Beranda</a></li>
+        <li><a href="profil.html" class="nav-link">Profil</a></li>
+        <li><a href="/kontak.html" class="nav-link">Kontak</a></li>
+      </ul>
+    </nav>
+
+    <!-- Form -->
+    <form>
+      <div class="form-container">
+        <div class="form-header">
+          <h1>FORM SURAT KETERANGAN DOMISILI</h1>
+        </div>
+
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="nama">Nama:</label>
+            <input type="text" id="nama" name="nama" required />
+          </div>
+
+          <div class="form-group">
+            <label for="nik">NIK:</label>
+            <input type="text" id="nik" name="nik" required />
+          </div>
+
+          <div class="form-group">
+            <label for="ttl">Tempat, Tanggal Lahir:</label>
+            <input
+              type="text"
+              id="ttl"
+              name="ttl"
+              placeholder="Contoh: Jakarta, 10 Januari 2005"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="jenis_kelamin">Jenis Kelamin:</label>
+            <select id="jenis_kelamin" name="jenis_kelamin" required>
+              <option value="">-- Pilih Jenis Kelamin --</option>
+              <option value="Laki-laki">Laki-laki</option>
+              <option value="Perempuan">Perempuan</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="pekerjaan">Pekerjaan:</label>
+            <input type="text" id="pekerjaan" name="pekerjaan" required />
+          </div>
+
+          <div class="form-group">
+            <label for="agama">Agama:</label>
+            <select id="agama" name="agama" required>
+              <option value="">-- Pilih Agama --</option>
+              <option value="Islam">Islam</option>
+              <option value="Kristen">Kristen</option>
+              <option value="Katolik">Katolik</option>
+              <option value="Hindu">Hindu</option>
+              <option value="Buddha">Buddha</option>
+              <option value="Konghucu">Konghucu</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="status">Status Pernikahan:</label>
+            <select id="status" name="status" required>
+              <option value="">-- Pilih Status --</option>
+              <option value="Belum Menikah">Belum Menikah</option>
+              <option value="Menikah">Menikah</option>
+              <option value="Cerai Hidup">Cerai Hidup</option>
+              <option value="Cerai Mati">Cerai Mati</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="kewarganegaraan">Kewarganegaraan:</label>
+            <input
+              type="text"
+              id="kewarganegaraan"
+              name="kewarganegaraan"
+              placeholder="Contoh: Indonesia"
+              required
+            />
+          </div>
+
+          <div class="form-submit">
+            <button type="submit" class="btn-submit">Kirim</button>
+          </div>
+        </div>
+      </div>
+    </form>
+
+    <!-- HASIL FORM MUNCUL DI SINI -->
+    <div id="hasil" class="form-container"></div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      © 2025 Kelurahan Ciracas - Pemerintah Kota Jakarta Timur
+    </footer>
+
+    <!-- File JavaScript -->
+    <script src="surat_domisili.js"></script>
+  </body>
+</html>

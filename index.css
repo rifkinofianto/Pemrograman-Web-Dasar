@@ -1,0 +1,329 @@
+/* ========== GLOBAL ========== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  color: #333;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* ========== NAVBAR ========== */
+.navbar {
+  background: #f5f5f5;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: .5rem 2rem;
+}
+
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.navbar-left img {
+  width: 100px;
+  height: 60px;
+  object-fit: contain;
+}
+
+.navbar h1 {
+  margin: 0;
+  color: #004c99;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+
+.nav-links a:hover,
+.nav-links .active {
+  color: #004c99;
+}
+
+/* ========== WELCOME ========== */
+.welcome {
+  width: 100%;
+  padding: 2rem 1rem;
+  text-align: center;
+}
+
+.welcome h1 {
+  margin-bottom: 1rem;
+  color: #003366;
+}
+
+.welcome p {
+  max-width: 800px;
+  margin: 0 auto 2rem;
+  line-height: 1.6;
+}
+
+/* ========== SAMBUTAN & PETA ========== */
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  margin: 2rem auto;
+  max-width: 1100px;
+  padding: 2rem;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+.sambutan, .peta {
+  flex: 1 1 400px;
+  min-width: 300px;
+}
+
+.sambutan h2,
+.peta h2 {
+  color: #004c99;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.sambutan img {
+  float: left;
+  margin-right: 1rem;
+  width: 100px;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.sambutan p {
+  text-align: justify;
+  line-height: 1.6;
+}
+
+.peta iframe {
+  width: 100%;
+  height: 350px;
+  border: none;
+  border-radius: 10px;
+}
+
+/* ========== PELAYANAN ========== */
+.pelayanan {
+  margin: 2rem auto;
+  max-width: 1100px;
+  padding: 2rem;
+  background: #e8f6ff;
+  border-radius: 10px;
+}
+
+.pelayanan h2 {
+  color: #004c99;
+  margin-bottom: 1rem;
+}
+
+.pelayanan ul {
+  list-style: disc;
+  padding-left: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+}
+
+.pelayanan a {
+  font-weight: 500;
+  text-decoration: underline;
+  color: #333;
+}
+
+.pelayanan a:hover {
+  color: #004c99;
+}
+
+/* ========== KONTAK PAGE ========== */
+.kontak-container {
+  padding: 2.5rem;
+  background: #fff;
+  margin: 2rem auto;
+  max-width: 950px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  border-radius: 10px;
+  line-height: 1.6;
+}
+
+.kontak-container h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #007bff;
+}
+
+.intro {
+  text-align: center;
+  margin: 0 auto 2rem;
+  max-width: 750px;
+}
+
+.kontak-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px,1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  background: #f5f7f8;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 0 6px rgba(0,0,0,0.05);
+}
+
+.blue-title, .green-title {
+  margin-bottom: .8rem;
+  padding-left: .7rem;
+  border-left: 5px solid;
+}
+
+.blue-title {
+  color: #007bff;
+  border-color: #007bff;
+}
+
+.green-title {
+  color: #029723;
+  border-color: #00ff26;
+}
+
+.link, .link-bold {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.link-bold {
+  font-weight: bold;
+}
+
+.link:hover, .link-bold:hover {
+  text-decoration: underline;
+}
+
+/* ========== FOOTER ========== */
+footer {
+  text-align: center;
+  background: #f5f5f5;
+  padding: 1rem;
+  margin-top: 2rem;
+  font-size: .9rem;
+  color: #555;
+}
+
+/* ========== PROFIL PAGE ========== */
+.profil-container {
+  max-width: 950px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+}
+
+.profil-title {
+  color: #004c99;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.profil-desc {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.card.green { border-left: 5px solid #00ff26; }
+.card.blue { border-left: 5px solid #004c99; }
+.card.yellow { border-left: 5px solid #e5ff00; }
+.card.purple { border-left: 5px solid #aa00ff; }
+.card.orange { border-left: 5px solid #ffa200; }
+.card h2 { margin-bottom: 1rem; }
+.card ul { padding-left: 1.2rem; }
+
+/* ========== FORM SKCK PAGE ========== */
+.form-container {
+  width: 100%;
+  max-width: 700px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+.form-container h1, 
+.form-title, 
+.form-header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #004c99;
+}
+
+.form-group {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.form-group label {
+  width: 200px;
+  font-weight: bold;
+}
+
+.form-group input,
+.form-group select {
+  width: 60%;
+  padding: 6px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+.form-group select {
+  width: 62%;
+}
+
+button, .btn-submit {
+  padding: 8px 20px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover,
+.btn-submit:hover {
+  background: #0056b3;
+}
+
+hasil.container {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  background: #e8f6ff;
+  border-radius: 10px;
+}
